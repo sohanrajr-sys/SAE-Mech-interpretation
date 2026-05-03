@@ -1,0 +1,11 @@
+{
+  "layer": 1,
+  "total_features": 2048,
+  "interpretable_features": 922,
+  "dead_features": 47,
+  "label_counts": {
+    "syntactic": 624,
+    "induction": 95,
+    "token_boundary": 203
+  }
+}

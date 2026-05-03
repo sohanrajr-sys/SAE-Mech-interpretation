@@ -1,0 +1,6 @@
+dataset,cosine_similarity,drop_pct
+wikitext103_test,1.0,0.0
+wikitext2_test,1.0,0.0
+ag_news_test,0.9101,8.99
+python_code,0.7248,27.52
+adversarial_shuffled,0.8924,10.76

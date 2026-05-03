@@ -1,0 +1,120 @@
+{
+  "transformer": {
+    "final_loss": 4.0848,
+    "final_perplexity": 59.43,
+    "min_loss": 3.7906,
+    "training_steps": 71340
+  },
+  "sae": {
+    "layer0": {
+      "final_loss": 0.045747,
+      "final_l0": 32.0,
+      "final_dead_features": 0,
+      "active_features": 2048,
+      "n_training_tokens": 25000000
+    },
+    "layer1": {
+      "final_loss": 0.23234,
+      "final_l0": 32.0,
+      "final_dead_features": 0,
+      "active_features": 2048,
+      "n_training_tokens": 25000000
+    }
+  },
+  "feature_analysis": {
+    "layer0": {
+      "layer": 0,
+      "total_features": 2048,
+      "interpretable_features": 621,
+      "dead_features": 114,
+      "label_counts": {
+        "syntactic": 399,
+        "induction": 94,
+        "token_boundary": 128
+      }
+    },
+    "layer1": {
+      "layer": 1,
+      "total_features": 2048,
+      "interpretable_features": 922,
+      "dead_features": 47,
+      "label_counts": {
+        "syntactic": 624,
+        "induction": 95,
+        "token_boundary": 203
+      }
+    },
+    "total_interpretable": 1543
+  },
+  "activation_patching": {
+    "n_experiments": 300,
+    "n_pairs": 15,
+    "n_hook_sites": 20,
+    "top_causal_sites": [
+      {
+        "hook": "blocks.0.ln1.hook_normalized",
+        "mean_ldr": 0.9043
+      },
+      {
+        "hook": "blocks.0.attn.hook_z",
+        "mean_ldr": 0.9043
+      },
+      {
+        "hook": "blocks.0.hook_attn_out",
+        "mean_ldr": 0.9043
+      }
+    ]
+  },
+  "robustness": {
+    "layer0": {
+      "scores": {
+        "wikitext103_test": {
+          "cosine_similarity": 1.0,
+          "drop_pct": 0.0
+        },
+        "wikitext2_test": {
+          "cosine_similarity": 1.0,
+          "drop_pct": 0.0
+        },
+        "ag_news_test": {
+          "cosine_similarity": 0.935,
+          "drop_pct": 6.5
+        },
+        "python_code": {
+          "cosine_similarity": 0.731,
+          "drop_pct": 26.9
+        },
+        "adversarial_shuffled": {
+          "cosine_similarity": 0.9123,
+          "drop_pct": 8.77
+        }
+      },
+      "adversarial_drop_pct": 8.77
+    },
+    "layer1": {
+      "scores": {
+        "wikitext103_test": {
+          "cosine_similarity": 1.0,
+          "drop_pct": 0.0
+        },
+        "wikitext2_test": {
+          "cosine_similarity": 1.0,
+          "drop_pct": 0.0
+        },
+        "ag_news_test": {
+          "cosine_similarity": 0.9101,
+          "drop_pct": 8.99
+        },
+        "python_code": {
+          "cosine_similarity": 0.7248,
+          "drop_pct": 27.52
+        },
+        "adversarial_shuffled": {
+          "cosine_similarity": 0.8924,
+          "drop_pct": 10.76
+        }
+      },
+      "adversarial_drop_pct": 10.76
+    }
+  }
+}

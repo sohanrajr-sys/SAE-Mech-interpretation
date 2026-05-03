@@ -1,0 +1,25 @@
+{
+  "layer": 0,
+  "stability_scores": {
+    "wikitext103_test": {
+      "cosine_similarity": 1.0,
+      "drop_pct": 0.0
+    },
+    "wikitext2_test": {
+      "cosine_similarity": 1.0,
+      "drop_pct": 0.0
+    },
+    "ag_news_test": {
+      "cosine_similarity": 0.935,
+      "drop_pct": 6.5
+    },
+    "python_code": {
+      "cosine_similarity": 0.731,
+      "drop_pct": 26.9
+    },
+    "adversarial_shuffled": {
+      "cosine_similarity": 0.9123,
+      "drop_pct": 8.77
+    }
+  }
+}
